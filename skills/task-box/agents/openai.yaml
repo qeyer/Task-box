@@ -1,4 +1,4 @@
 interface:
   display_name: "任务收纳"
-  short_description: "根据任务类型自动建立独立工作目录并有序管理全部产出文件"
-  default_prompt: "使用 $task-box 为这个新任务建立独立、有序且按需生成的工作目录。"
+  short_description: "按任务新建或复用目录，管理素材、交付版本和续做记录"
+  default_prompt: "使用 $task-box 判断本次任务应复用还是新建目录，按需收纳文件并标明当前成品位置。"
